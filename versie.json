@@ -1,6 +1,6 @@
 {
- "version": "1.0.1",
+ "version": "1.0.2",
  "file": "app.asar",
- "sha256": "2e757ec56f3e0c2b5df2ae5ae694b40b3af324ca96fec76f66e548958027e7c4",
- "notes": "Eerste versie met updater"
+ "sha256": "4cdb32feac2f7e1d40e22955ceb749149b861228b311b4933275e2481548f104",
+ "notes": "Rechtermuisknop-menu, terug- en sluitknop, markeren met de muis"
 }
