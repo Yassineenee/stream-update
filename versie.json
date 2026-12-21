@@ -1,6 +1,6 @@
 {
- "version": "1.0.4",
+ "version": "1.0.5",
  "file": "app.asar",
- "sha256": "781f63be48183f186a856e88aefeab6ad79c1c72592e3844000952b486b6113a",
- "notes": "- Update-melding verschijnt nog maar 1x bij het opstarten\n- Klikken op een categorie springt niet meer naar de eerste zender\n- Rechtermuismenu, terug- en sluitknop"
+ "sha256": "31bbc2c1ac5a51a8b42ec90029736ec6e21f4f0ae79ffbf4c1fe183a6153b9e6",
+ "notes": "- Updates komen nu direct binnen (geen wachttijd meer)\n- Update-melding 1x bij opstarten\n- Klikken op een categorie springt niet meer naar de eerste zender"
 }
