@@ -1,6 +1,6 @@
 {
- "version": "1.0.3",
+ "version": "1.0.4",
  "file": "app.asar",
- "sha256": "5278ca376acae90cef7fbbb85a5d5afb3e77daf3489672afa1b26f20f61f3a50",
- "notes": "- Update-melding komt nu vanzelf (bij opstarten, elke 20 min, bij terugkeren)\n- Klikken op een categorie springt niet meer naar de eerste zender\n- Rechtermuismenu, terug- en sluitknop"
+ "sha256": "781f63be48183f186a856e88aefeab6ad79c1c72592e3844000952b486b6113a",
+ "notes": "- Update-melding verschijnt nog maar 1x bij het opstarten\n- Klikken op een categorie springt niet meer naar de eerste zender\n- Rechtermuismenu, terug- en sluitknop"
 }
