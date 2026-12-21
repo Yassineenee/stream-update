@@ -1,6 +1,6 @@
 {
- "version": "1.0.5",
+ "version": "1.0.6",
  "file": "app.asar",
- "sha256": "31bbc2c1ac5a51a8b42ec90029736ec6e21f4f0ae79ffbf4c1fe183a6153b9e6",
- "notes": "- Updates komen nu direct binnen (geen wachttijd meer)\n- Update-melding 1x bij opstarten\n- Klikken op een categorie springt niet meer naar de eerste zender"
+ "sha256": "68851b379a3d175199be0c389f590ec5d767365ecff3cdcc56a0a5b2b292ab0b",
+ "notes": "- Kwaliteit kiezen in de speler (360p, 720p, 1080p, 4K) met resolutie, bitrate en codec, voor streams met meerdere kwaliteiten\n- Nieuwe knop 'Kwaliteit' in de afspeelbalk"
 }
