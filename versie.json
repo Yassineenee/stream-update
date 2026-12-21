@@ -1,6 +1,6 @@
 {
- "version": "1.0.6",
+ "version": "1.0.7",
  "file": "app.asar",
- "sha256": "68851b379a3d175199be0c389f590ec5d767365ecff3cdcc56a0a5b2b292ab0b",
- "notes": "- Kwaliteit kiezen in de speler (360p, 720p, 1080p, 4K) met resolutie, bitrate en codec, voor streams met meerdere kwaliteiten\n- Nieuwe knop 'Kwaliteit' in de afspeelbalk"
+ "sha256": "42c083ad50946303d69248449354be374337d382f83259ea9a87e5d788d481eb",
+ "notes": "- Tijdens het afspelen staat alleen nog de Terug-knop (geen sluitknop meer)\n- Kwaliteit kiezen in de speler"
 }
