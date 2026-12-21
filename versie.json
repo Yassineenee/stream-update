@@ -1,6 +1,6 @@
 {
- "version": "1.0.7",
+ "version": "1.0.8",
  "file": "app.asar",
- "sha256": "42c083ad50946303d69248449354be374337d382f83259ea9a87e5d788d481eb",
- "notes": "- Tijdens het afspelen staat alleen nog de Terug-knop (geen sluitknop meer)\n- Kwaliteit kiezen in de speler"
+ "sha256": "d62d4cea4826ba1dd3a996e0ee9ec6516a77459b9e2e30710802263a308268c4",
+ "notes": "- Ondertitels blijven zichtbaar ook als de balk weg is\n- Tijdens het afspelen alleen de Terug-knop"
 }
