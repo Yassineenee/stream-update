@@ -1,6 +1,6 @@
 {
- "version": "1.0.2",
+ "version": "1.0.3",
  "file": "app.asar",
- "sha256": "4cdb32feac2f7e1d40e22955ceb749149b861228b311b4933275e2481548f104",
- "notes": "Rechtermuisknop-menu, terug- en sluitknop, markeren met de muis"
+ "sha256": "5278ca376acae90cef7fbbb85a5d5afb3e77daf3489672afa1b26f20f61f3a50",
+ "notes": "- Update-melding komt nu vanzelf (bij opstarten, elke 20 min, bij terugkeren)\n- Klikken op een categorie springt niet meer naar de eerste zender\n- Rechtermuismenu, terug- en sluitknop"
 }
